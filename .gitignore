@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+release/
+asar-extracted/
+android/app/build/
+
+# Logs and debug output
+*.log
+electron-stdout.txt
+electron-stderr.txt
+out.txt
+err.txt
+debug_electron.ps1
+capture_errors.ps1
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
